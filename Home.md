@@ -31,8 +31,3 @@ BQBluetooth.blockOnPeripheralStateChange { (peripheral, state) in
 BQBluetooth.autoConnect(peripheralName: peripheralName)
 ```
 
-
-
-//开始连接
-BQBluetooth.autoConnect(peripheralName: peripheralName)
-`
