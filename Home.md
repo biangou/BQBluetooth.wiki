@@ -68,3 +68,24 @@ BQBluetooth.autoConnect(peripheralName: peripheralName)
         print("\(peripherlName) 收到数据 \(data.toString())")
     }
 ```
+## 蓝牙设备操作
+
+```
+//连接至蓝牙外设 
+let peripheral:BQPeripheral = ...
+//连接制定蓝牙设备
+BQBluetooth.connect(BQPeripheral: peripheral)
+
+//推荐使用
+//这个连接不需要等待扫描到固定设备后连接，可以根据蓝牙名称自动连接
+BQBluetooth.autoConnect(peripheralName: "your peripheral name")
+
+
+//断开连接
+
+//根据蓝牙名称断开连接 推荐使用
+BQBluetooth.disConnect(peripheralName: "your peripheral name")
+//断开制定蓝牙设备
+BQBluetooth.discConnect(BQPeripheral: peripheral)
+
+```
