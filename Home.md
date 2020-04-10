@@ -72,8 +72,9 @@ BQBluetooth.autoConnect(peripheralName: peripheralName)
 
 ```
 //连接至蓝牙外设 
-let peripheral:BQPeripheral = ...
+
 //连接制定蓝牙设备
+let peripheral:BQPeripheral = ...
 BQBluetooth.connect(BQPeripheral: peripheral)
 
 //推荐使用
