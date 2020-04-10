@@ -2,7 +2,7 @@ Welcome to the BQBluetooth wiki!
 
 BQBluetooth 目前实现有两种数据回调方式，block和delegate，实现的功能类似，推荐使用block
 
-#### 快速使用
+## 快速使用
 
 
 ```
@@ -23,7 +23,7 @@ BQBluetooth.blockOnPeripheralStateChange { (peripheral, state) in
 }
 ``` 
 
-
+### 开始连接
 
 ```
 //开始连接
